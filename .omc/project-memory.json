@@ -1,0 +1,93 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1775692897172,
+  "projectRoot": "/Users/mou/Desktop/Personal/Videos",
+  "techStack": {
+    "languages": [
+      {
+        "name": "Python",
+        "version": null,
+        "confidence": "high",
+        "markers": [
+          "requirements.txt"
+        ]
+      }
+    ],
+    "frameworks": [],
+    "packageManager": "pip",
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": null,
+    "testCommand": null,
+    "lintCommand": null,
+    "devCommand": null,
+    "scripts": {}
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [],
+    "gitBranches": null
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "Content": {
+      "path": "Content",
+      "purpose": null,
+      "fileCount": 5,
+      "lastAccessed": 1775692897167,
+      "keyFiles": [
+        "CogoAnimacion.mp4",
+        "MouAnimacion.mp4",
+        "audio1.wav",
+        "audio2.wav",
+        "idle.png"
+      ]
+    },
+    "__pycache__": {
+      "path": "__pycache__",
+      "purpose": null,
+      "fileCount": 3,
+      "lastAccessed": 1775692897168,
+      "keyFiles": [
+        "audio_analysis.cpython-314.pyc",
+        "main.cpython-314.pyc",
+        "renderer.cpython-314.pyc"
+      ]
+    }
+  },
+  "hotPaths": [
+    {
+      "path": "Content/Video1/Manim/main.py",
+      "accessCount": 27,
+      "lastAccessed": 1775697800736,
+      "type": "file"
+    },
+    {
+      "path": "main.py",
+      "accessCount": 18,
+      "lastAccessed": 1775693588083,
+      "type": "file"
+    },
+    {
+      "path": "renderer.py",
+      "accessCount": 12,
+      "lastAccessed": 1775693125701,
+      "type": "file"
+    },
+    {
+      "path": "Content/Video1/Manim/manim.cfg",
+      "accessCount": 2,
+      "lastAccessed": 1775697120508,
+      "type": "file"
+    }
+  ],
+  "userDirectives": []
+}

@@ -1,0 +1,19 @@
+{
+  "audio1": "/Users/mou/Desktop/Personal/Videos/Content/audio2.wav",
+  "audio2": "/Users/mou/Desktop/Personal/Videos/Content/audio1.wav",
+  "talking1": "/Users/mou/Desktop/Personal/Videos/Content/MouAnimacion.mp4",
+  "talking2": "/Users/mou/Desktop/Personal/Videos/Content/CogoAnimacion.mp4",
+  "idle": "/Users/mou/Desktop/Personal/Videos/Content/idle.mp4",
+  "output": "/Users/mou/Desktop/Personal/Videos/output.mp4",
+  "spk1_name": "Mou",
+  "spk2_name": "Cogo",
+  "threshold1": -43.5,
+  "threshold2": -55.2,
+  "min_speech": 0.15,
+  "min_silence": 0.32435,
+  "fps": 24,
+  "crf": 18,
+  "priority": "Speaker 1",
+  "prev_start": "0:00",
+  "prev_end": "0:30"
+}
