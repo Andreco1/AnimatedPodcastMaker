@@ -1,0 +1,19 @@
+{
+  "audio1": "C:/Users/smog/Desktop/Videos/Categorias/audio2.wav",
+  "audio2": "C:/Users/smog/Desktop/Videos/Categorias/audio1.wav",
+  "talking1": "C:/Users/smog/Desktop/Videos/Categorias/personaje2/MouAnimacion.mp4",
+  "talking2": "C:/Users/smog/Desktop/Videos/Categorias/personaje1/CogoAnimacion.mp4",
+  "idle": "C:/Users/smog/Desktop/Videos/Categorias/personaje1/idle.mp4",
+  "output": "C:/Users/smog/Desktop/Videos/programa/output_podcast.mp4",
+  "spk1_name": "Mou",
+  "spk2_name": "Cogo",
+  "threshold1": -47.5,
+  "threshold2": -55.0,
+  "min_speech": 0.14555,
+  "min_silence": 0.28895000000000004,
+  "fps": 24,
+  "crf": 0,
+  "priority": "Speaker 1",
+  "prev_start": "0:00",
+  "prev_end": "0:30"
+}

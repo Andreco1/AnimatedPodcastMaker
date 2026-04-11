@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ffmpeg -i /Users/mou/Desktop/Personal/Videos/Content/Video1/Manim/media/videos/main/480p15/TopologiaWhiteboard.mp4 -vf \"select=eq\\(n\\\\,30\\),select=eq\\(n\\\\,60\\),select=eq\\(n\\\\,120\\)\" -vsync 0 /tmp/frame_%02d.png)",
+      "Bash(ffmpeg -i /Users/mou/Desktop/Personal/Videos/Content/Video1/Manim/media/videos/main/480p15/TopologiaWhiteboard.mp4 -ss 00:00:05 -frames:v 1 /tmp/frame_ball.png -ss 00:00:20 -frames:v 1 /tmp/frame_def.png -ss 00:00:35 -frames:v 1 /tmp/frame_ex.png -y)",
+      "Bash(python3 -c \"from manim import config; print\\(''frame_height:'', config.frame_height, ''\\\\nframe_width:'', config.frame_width, ''\\\\npixel_height:'', config.pixel_height, ''\\\\npixel_width:'', config.pixel_width\\)\")"
+    ]
+  }
+}

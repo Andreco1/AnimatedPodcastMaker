@@ -719,7 +719,7 @@ def generate_video(config: dict, progress_callback=None, log_callback=None) -> s
         v1 = float(rms1[i]) if i < len(rms1) else 0.0
         v2 = float(rms2[i]) if i < len(rms2) else 0.0
 
-        if v1 > th1 and v1 >= v2:
+        if v1 > th1 and v2 <= th2:
             if i % switch_interval == 0:
                 current_anim1 = random.choice(anims1)
                 anim1_start   = i
