@@ -1,7 +1,0 @@
-{
-  "tool_name": "Read",
-  "tool_input_preview": "{\"file_path\":\"/tmp/p_ex.png\"}",
-  "error": "File does not exist. Note: your current working directory is /Users/mou/Desktop/Personal/Videos/Content/Video1/Manim.",
-  "timestamp": "2026-04-09T01:09:25.536Z",
-  "retry_count": 1
-}
